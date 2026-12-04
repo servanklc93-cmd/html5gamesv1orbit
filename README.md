@@ -10,6 +10,8 @@ GPU dust) is there because the browser can do it.
 
 ![a run in the first sector: planets, three black holes, the comet circling the planet it starts on](docs/screenshot.jpg)
 
+**Play it: https://servanklc93-cmd.github.io/html5gamesv1orbit/**
+
 No build step, no dependencies, no assets to load: about 3,300 lines in
 `index.html`, plus an icon, a manifest and a service worker for offline play.
 
